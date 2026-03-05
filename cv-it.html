@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV IT | Jesus de la Lama Amengual</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Bricolage+Grotesque:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-it" data-page-id="cv_it">
+  <header class="site-header">
+    <a class="brand" href="index.html">Jesus de la Lama Amengual</a>
+    <nav class="top-nav">
+      <a href="index.html">Inicio</a>
+      <a href="cv-it.html" aria-current="page">CV IT</a>
+      <a href="cv-sax.html">CV Sax</a>
+    </nav>
+  </header>
+
+  <main class="cv-layout">
+    <section class="intro-card">
+      <img class="profile-photo" src="assets/jesus-it-photo.jpeg" alt="Jesus de la Lama portrait">
+      <div class="language-switch" aria-label="Selector de idioma">
+        <button class="lang-btn" type="button" data-set-lang="cast">Castellano</button>
+        <button class="lang-btn" type="button" data-set-lang="eng">English</button>
+        <button class="lang-btn" type="button" data-set-lang="mall">Mallorqui</button>
+      </div>
+      <button class="btn btn-ghost btn-pdf" type="button" data-action="download-pdf">Descargar PDF</button>
+
+      <h1>Jesus de la Lama Amengual</h1>
+      <p class="role" id="cv-role"></p>
+      <ul class="contact-list" id="cv-contacts"></ul>
+    </section>
+
+    <section class="content-card" id="cv-sections"></section>
+  </main>
+
+  <script src="intern/cv_it/cast.js" defer></script>
+  <script src="intern/cv_it/eng.js" defer></script>
+  <script src="intern/cv_it/mall.js" defer></script>
+  <script src="lang-switch.js" defer></script>
+</body>
+</html>
